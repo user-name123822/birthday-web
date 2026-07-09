@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.page{
+    display:none;
+    position:relative;
+    width:100%;
+    max-width:430px;
+}
+
+.page.active{
+    display:block;
+}
+
+.page img{
+    width:100%;
+    display:block;
+}
+
+/* START button */
+#startBtn{
+    position:absolute;
+    left:50%;
+    top:67%;
+    transform:translate(-50%,-50%);
+    width:45%;
+    height:60px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+}
+
+/* Cake button */
+#cakeBtn{
+    position:absolute;
+    left:50%;
+    top:48%;
+    transform:translate(-50%,-50%);
+    width:120px;
+    height:120px;
+    background:transparent;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* Gift button */
+#giftBtn{
+    position:absolute;
+    left:50%;
+    top:49%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:180px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+}
+
+/* Card button */
+#cardBtn{
+    position:absolute;
+    left:50%;
+    top:72%;
+    transform:translate(-50%,-50%);
+    width:50%;
+    height:60px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+}
+
+/* QR button */
+#qrBtn{
+    position:absolute;
+    left:50%;
+    top:48%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:220px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+}
